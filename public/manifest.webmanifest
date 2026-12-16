@@ -1,0 +1,28 @@
+{
+  "name": "HTML Viewer – Online HTML, CSS & JavaScript Editor",
+  "short_name": "HTML Viewer",
+  "description": "Create, edit and preview HTML, CSS and JavaScript online. Upload assets, test responsive websites and download complete projects as ZIP files.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F6F8FC",
+  "theme_color": "#4F46E5",
+  "categories": [
+    "developer tools",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
